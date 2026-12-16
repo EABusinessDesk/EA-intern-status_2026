@@ -1,0 +1,73 @@
+{
+  "generated_at_utc": "2026-12-16T07:20:36Z",
+  "local_date": "2026-12-16",
+  "window_start_utc": "2026-12-15T18:30:00Z",
+  "day1_date": "2026-09-15",
+  "elapsed_day_number": 93,
+  "org": "ExtremumAnalytics-CIR",
+  "projects": [
+    {
+      "project": "P1",
+      "name": "Retail Customer Intelligence Assistant",
+      "assignee": "Jahanvi Garg",
+      "repo": "EA-P1-Retail-Customer-Intelligence-Assistant",
+      "status": "api_error_401"
+    },
+    {
+      "project": "P2",
+      "name": "Construction & Interior Design Project Assistant",
+      "assignee": "Aastha Sehgal",
+      "repo": "EA-P2-construction-interior-design-assistant",
+      "status": "api_error_401"
+    },
+    {
+      "project": "P3",
+      "name": "Real Estate Finance Process Automation Assistant",
+      "assignee": "Samridhi Jain",
+      "repo": "EA-P3-Real-Estate-Finance-Process-Automation-Assistant",
+      "status": "api_error_401"
+    },
+    {
+      "project": "P4",
+      "name": "AI Coaching & Mentoring Assistant",
+      "assignee": "Divya Sharma",
+      "repo": "EA-P4-AI-Coaching-And-Mentoring-Assistant",
+      "status": "api_error_401"
+    },
+    {
+      "project": "P5",
+      "name": "AI Procurement Automation Assistant",
+      "assignee": "Nitin Sharma",
+      "repo": "EA-P5-AI-Procurement-Automation-Assistant",
+      "status": "api_error_401"
+    },
+    {
+      "project": "P6",
+      "name": "AI Legal Document & Compliance Assistant",
+      "assignee": "Parvesh",
+      "repo": "EA-P6-AI-Legal-Document---Compliance-Assistant",
+      "status": "api_error_401"
+    },
+    {
+      "project": "P7",
+      "name": "Cargo Risk & Fraud Intelligence Assistant",
+      "assignee": "Saurav Giri",
+      "repo": "cargo-risk-fraud-intelligence-assistant",
+      "status": "api_error_401"
+    },
+    {
+      "project": "P8",
+      "name": "AI E-Commerce Customer & Product Intelligence Assistant",
+      "assignee": "Jyotsna Kapoor",
+      "repo": "EA-P8-AI-E-Commerce-Customer-Product-Intelligence-Assistant",
+      "status": "api_error_401"
+    },
+    {
+      "project": "P9",
+      "name": "Marketing Intelligence Assistant",
+      "assignee": "Rudra Mehta",
+      "repo": "EA-P9-AI-Marketing-Inteligence-Assistant",
+      "status": "api_error_401"
+    }
+  ]
+}
