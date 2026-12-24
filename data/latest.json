@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-23T20:34:15Z",
-  "local_date": "2026-12-24",
-  "window_start_utc": "2026-12-23T18:30:00Z",
+  "generated_at_utc": "2026-12-24T20:33:53Z",
+  "local_date": "2026-12-25",
+  "window_start_utc": "2026-12-24T18:30:00Z",
   "day1_date": "2026-09-15",
-  "elapsed_day_number": 101,
+  "elapsed_day_number": 102,
   "org": "ExtremumAnalytics-CIR",
   "projects": [
     {
